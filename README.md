@@ -1,6 +1,8 @@
 <p>
   <a href="https://zaynap.pages.dev/">
     <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
       <img alt="Zaynap Kuandykova, electrical design engineer: power supply, substations, grounding, design documentation" src="./assets/hero-light.svg" width="100%">
@@ -15,6 +17,8 @@ I design power supply systems and the documentation behind them: engineering cal
 <p>
   <a href="https://zaynap.pages.dev/#stack">
     <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
       <img alt="Stack. Engineering: AutoCAD, Mathcad, MATLAB, Kontur. Software: SQL, Python, Go, Docker, Kubernetes, JavaScript, Linux, Burp Suite" src="./assets/stack-light.svg" width="100%">
@@ -27,6 +31,8 @@ I design power supply systems and the documentation behind them: engineering cal
 <p>
   <a href="https://zaynap.pages.dev/#highlights">
     <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/highlights-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="./assets/highlights-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/highlights-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/highlights-light.svg">
       <img alt="Highlights timeline: 2019 grounding diagnostics, 2021-2022 spacecraft power supply systems, 2024 power system development schemes" src="./assets/highlights-light.svg" width="100%">
@@ -56,6 +62,8 @@ I design power supply systems and the documentation behind them: engineering cal
 <p>
   <a href="https://zaynap.pages.dev/">
     <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/site-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="./assets/site-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/site-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/site-light.svg">
       <img alt="Portfolio preview: https://zaynap.pages.dev/" src="./assets/site-light.svg" width="100%">
